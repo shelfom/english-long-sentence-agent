@@ -1,4 +1,6 @@
-# MBA · Minus Before Add · 先减后加
+# 英语长难句分析智能体
+
+**MBA · Minus Before Add · 先减后加**
 
 **海归湾国际教育 Turtle Bay International Education（天津）** 的长难句拆解法，做成了一个 AI 技能（Skill）。
 
@@ -16,13 +18,13 @@
 ## 安装 Install
 
 ### Claude 网页版 / 桌面版（claude.ai）
-1. 下载技能包：<https://github.com/shelfom/tb-mba-skill/releases/latest/download/mba-long-sentences.zip>
+1. 下载技能包：<https://github.com/shelfom/english-long-sentence-agent/releases/latest/download/mba-long-sentences.zip>
 2. 打开 **Settings → Capabilities → Skills**，点 **Upload skill**，选中刚下载的 zip。
 3. 打开开关即可。
 
 ### Claude Code
 ```
-/plugin marketplace add shelfom/tb-mba-skill
+/plugin marketplace add shelfom/english-long-sentence-agent
 /plugin install tb-mba@turtle-bay
 ```
 

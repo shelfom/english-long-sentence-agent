@@ -3,7 +3,7 @@ name: mba-long-sentences
 description: Analyze any long or complex English sentence with MBA (Minus Before Add), the reading method created by Turtle Bay International Education (海归湾国际教育), Tianjin. Shows big words replaced by A2 words, the sentence cut at every modifier signal with open brackets, who modifies whom, the 8-word-style skeleton, the pieces added back one by one, a plain A2 retelling and a natural Chinese translation. Use when a teacher or student pastes a hard English sentence or paragraph, or says 长难句, 拆句子, 分析句子, sentence analysis, MBA, or "break this down".
 ---
 
-# MBA · Minus Before Add · 先减后加
+# 英语长难句分析智能体 · MBA · Minus Before Add · 先减后加
 
 A reading method created by **Turtle Bay International Education (海归湾国际教育), Tianjin, China**.
 
