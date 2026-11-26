@@ -1,0 +1,15 @@
+{
+  "name": "turtle-bay",
+  "description": "Turtle Bay International Education 海归湾国际教育 · teaching skills for English teachers",
+  "owner": {
+    "name": "Turtle Bay International Education 海归湾国际教育"
+  },
+  "plugins": [
+    {
+      "name": "tb-mba",
+      "description": "MBA · Minus Before Add · 先减后加 — analyse any long English sentence the Turtle Bay way.",
+      "source": "./",
+      "version": "1.0.0"
+    }
+  ]
+}

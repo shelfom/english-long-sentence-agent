@@ -1,0 +1,7 @@
+{
+  "name": "tb-mba",
+  "version": "1.0.0",
+  "description": "MBA · Minus Before Add · 先减后加 — Turtle Bay International Education's method for analysing long English sentences: shrink big words, cut at modifier signals, find the skeleton, add back, say it simple, natural Chinese translation.",
+  "author": { "name": "Turtle Bay International Education 海归湾国际教育" },
+  "skills": ["./skills/mba-long-sentences"]
+}
