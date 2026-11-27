@@ -203,12 +203,6 @@ defray the rising cost of entrenched entitlements by incrementally watering down
 
 债务开支飙升、经济增长乏力，压得一些政府喘不过气。为了兑现竞选承诺、负担越来越高的既有福利开支，它们逐步削减弱势群体赖以生活的保障。越来越多的年轻人担心前途黯淡，奋起反抗。
 
-## 12 · 练习
-
-**Your turn · 轮到你了**
-
-> Stretched public budgets, squeezed between soaring debt costs and anaemic growth, have prompted growing numbers of young people, fearful that their prospects are fading, to lash out in countries where cash-strapped governments, struggling to keep their electoral promises, defray the rising cost of entrenched entitlements by incrementally watering down the social provisions on which the most vulnerable have come to depend.
-
-现在自己试一次：在哪里切？去掉修饰语，剩下什么？想再看一遍，可以选择任意一步。
+**讲完了。** 想回看，可以选择任意一步；也可以换一个新句子。
 
 MBA · Minus Before Add — 海归湾国际教育 Turtle Bay International Education

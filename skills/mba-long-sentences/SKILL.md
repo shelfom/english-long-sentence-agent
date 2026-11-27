@@ -1,6 +1,6 @@
 ---
 name: mba-long-sentences
-description: Teach English sentences and paragraphs with 海归湾国际教育's MBA (Minus Before Add, 先减后加) method. Use when a reader asks to 拆句、分析长难句、换词、找骨架 or to break down a sentence. Teach a slow pass with C1+ vocabulary simplified, restore the exact original, replay it quickly, then let the learner try.
+description: Teach English sentences and paragraphs with 海归湾国际教育's MBA (Minus Before Add, 先减后加) method. Use when a reader asks to 拆句、分析长难句、换词、找骨架 or to break down a sentence. Teach a slow pass with C1+ vocabulary simplified, restore the exact original, then replay it quickly.
 ---
 
 # 英语长难句分析智能体 · MBA · Minus Before Add · 先减后加
@@ -11,7 +11,7 @@ Use brief Chinese explanations by default. When the learner chooses English, exp
 
 ## Teaching sequence
 
-Use the following numbered headings exactly. There is one **unnumbered** transition titled **原句** between 6 and 7. In a chat, show each chunk or substitution on its own line so the order is clear. On screen, animate one change at a time. Let the reader click the named next action or press Enter. Stages 3–4 and 8–9 share one view. As subtraction finishes, the complete core emerges automatically in the center, with its own Chinese translation. Wait there for the learner to start rebuilding. Keep the numbered stages available for review.
+Use the following numbered headings exactly. There is one **unnumbered** transition titled **原句** between 6 and 7. In a chat, show each chunk or substitution on its own line so the order is clear. On screen, animate one change at a time, and keep something moving wherever the analysis is still at work. Through step 6 and 原句, let the reader click the named next action or press Enter; once a step is over, make that action flash. From step 7 the replay runs on by itself to the end. Stages 3–4 and 8–9 share one view. As subtraction finishes, the complete core emerges automatically in the center, with its own Chinese translation. In the slow pass, wait there for the learner to start rebuilding. After step 11, say the sentence is done and offer two ways on: review any step, or analyse a new sentence. Keep the numbered stages available for review.
 
 | Step | What the learner sees |
 |---|---|
@@ -27,7 +27,6 @@ Use the following numbered headings exactly. There is one **unnumbered** transit
 | 9 · 骨架 | Bring the original-wording core into focus where the learner has been watching the cuts. Show its Chinese translation, required verb pattern and word count. |
 | 10 · 加法 | Add the original chunks back briskly in reading order, one at a time. The final English must match the source. Restore the Chinese translation alongside each addition and show the full translation when the English sentence is complete. |
 | 11 · 翻译 | Give a brief natural Chinese translation of the complete original. Keep its meaning and tone. |
-| 12 · 练习 | Label the screen “Your turn · 轮到你了” and show the complete original again. Invite the learner to try the process independently, with the option to revisit any step. Leave the exercise ungraded and provide no feedback or answer key here. |
 
 ## Vocabulary and source alignment
 
@@ -37,6 +36,6 @@ Keep tense, agreement, part of speech and verb patterns. Only swap chunks that f
 
 ## Before finishing
 
-Read the main predicate with its objects and complements intact. Check that the modifier questions point to real words. Rejoin the simplified chunks and compare with step 2, then rejoin the original chunks and compare with the source. Check both whole-sentence Chinese translations and every step-5 chunk gloss. A simple sentence can have an empty replacement list and an empty modifier list. Keep those teaching steps brief and preserve the practice opportunity.
+Read the main predicate with its objects and complements intact. Check that the modifier questions point to real words. Rejoin the simplified chunks and compare with step 2, then rejoin the original chunks and compare with the source. Check both whole-sentence Chinese translations and every step-5 chunk gloss. A simple sentence can have an empty replacement list and an empty modifier list. Keep those teaching steps brief.
 
 MBA · Minus Before Add — 海归湾国际教育 Turtle Bay International Education
