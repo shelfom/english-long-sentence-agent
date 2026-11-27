@@ -1,7 +1,11 @@
 {
   "name": "tb-mba",
-  "version": "1.0.0",
-  "description": "英语长难句分析智能体 · MBA · Minus Before Add · 先减后加 — Turtle Bay International Education's method for analysing long English sentences: shrink big words, cut at modifier signals, find the skeleton, add back, say it simple, natural Chinese translation.",
-  "author": { "name": "Turtle Bay International Education 海归湾国际教育" },
-  "skills": ["./skills/mba-long-sentences"]
+  "version": "2.0.0",
+  "description": "英语长难句分析智能体 · MBA · 先减后加。用十二步读懂英文，逐个替换 C1+ 难词、拆解主干、还原原句并独立练习。",
+  "author": {
+    "name": "Turtle Bay International Education 海归湾国际教育"
+  },
+  "skills": [
+    "./skills/mba-long-sentences"
+  ]
 }
