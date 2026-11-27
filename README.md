@@ -1,5 +1,7 @@
 # 英语长难句分析智能体
 
+**[打开在线分析器 · Open the web analyzer](https://sentence.turtlebayedu.com)**　｜　[下载技能包 · Download the skill](https://github.com/shelfom/english-long-sentence-agent/releases/latest/download/mba-long-sentences.zip)
+
 **MBA · Minus Before Add · 先减后加**
 
 **海归湾国际教育 Turtle Bay International Education（天津）** 的长难句拆解法，做成了一个 AI 技能（Skill）。
